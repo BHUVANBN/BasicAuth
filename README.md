@@ -54,28 +54,6 @@ Copy the environment file and configure it:
 ```bash
 cp env.example .env
 ```
-
-Edit `.env` with your configuration:
-```env
-# Server Configuration
-PORT=3000
-NODE_ENV=development
-
-# MongoDB Connection
-MONGODB_URI=mongodb://localhost:27017/auth_system
-
-# JWT Secret (generate a strong random string)
-JWT_SECRET=your_super_secret_jwt_key_here
-
-# Email Configuration (Gmail)
-EMAIL_USER=your_email@gmail.com
-EMAIL_PASS=your_app_password_here
-EMAIL_FROM=your_email@gmail.com
-
-# Frontend URL
-FRONTEND_URL=http://localhost:3000
-```
-
 ### 3. Gmail Setup
 To use Gmail for sending emails:
 1. Enable 2-factor authentication on your Gmail account
